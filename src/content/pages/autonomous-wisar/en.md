@@ -31,12 +31,12 @@ Dedicating agents to the delivery of sensors, however, is an inefficient use of 
 This is especially true since the sensors in the above work have scheduled deployments.
 A more effective overall search can be achieved by having mobile-agents multitask, i.e., search for the target as they deliver sensors.
 This research into autonomous WiSAR continued with the investigation into how mobile and static searches could be used together.
-The work has resulted in the formulation of a novel variant of the vechile routing problem and a novel hybrid search planning strategy.
+The work has resulted in the formulation of a novel variant of the vehicle routing problem and a novel hybrid search planning strategy.
 
 ![An example search with a dynamically deployed static-sensor network](/images/MobileStaticHybridSearch.jpg)
 <details>
 <summary>Figure Description:</summary>
-Hybrid search planning begins with planning a dynamically deployed static-sensor network like the one shown in (a). Mobile-robot routes are then planned to visit sensors in a sequence. The sequence is optimized to maximize the amount of spare-time robtos have between sensor deployments. The sequence can be visualized as a route to be taken by robots to visit the sensors as shown in (b). Finally, paths are planned for robots to visit their assigned sensors. Between sensor deployments, in their spare time, robots search for the target in a way that maximizes the probability of target detection. An example path is shown in (c) for the robot taking the maroon route in (b).
+Hybrid search planning begins with planning a dynamically deployed static-sensor network like the one shown in (a). Mobile-robot routes are then planned to visit sensors in a sequence. The sequence is optimized to maximize the amount of spare-time robots have between sensor deployments. The sequence can be visualized as a route to be taken by robots to visit the sensors as shown in (b). Finally, paths are planned for robots to visit their assigned sensors. Between sensor deployments, in their spare time, robots search for the target in a way that maximizes the probability of target detection. An example path is shown in (c) for the robot taking the maroon route in (b).
 </details>
 
 Select papers:
