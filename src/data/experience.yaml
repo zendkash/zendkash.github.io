@@ -91,7 +91,7 @@
         en: "September 2014–January 2015"
         jp: "2014年9月–2015年1月"
   description:
-    en: "The design and implementation of a large scale robotic work platform for reducing strain on workers in a hydroponic seedling farm. Developed initial prototype of the [Bevo Farms Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation). Specifically focused on devloping the autonomous control system and electronics for sensing and mobility."
+    en: "The design and implementation of a large scale robotic work platform for reducing strain on workers in a hydroponic seedling farm. Developed initial prototype of the [Bevo Farms Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation). Specifically focused on developing the autonomous control system and electronics for sensing and mobility."
     jp: "水耕苗農場における労働者の負担を軽減するための大規模ロボット作業プラットフォームの設計と実装。現在Bevo Farms社で運用されている[Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation)のプロトタイプの開発。特に制御、電子システムの開発に従事。"
 
 - id: nz-technologies
