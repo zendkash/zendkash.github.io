@@ -1,40 +1,30 @@
 # Project Overview
 
-This repository contains the source code for Zendai Kashino's personal academic and professional website, available at [https://kashino.info/](https://kashino.info/). The website serves as a portfolio for Zendai Kashino, an AI/ML Engineer, and includes information about his professional experience, education, publications, and other projects. The site is bilingual, with content available in both English and Japanese.
-
-The website is built with [Pelican](https://getpelican.com/), a static site generator written in Python. It uses a custom theme based on the Hyde theme.
+This repository contains the source code for Zendai Kashino's personal academic and professional website, available at [https://kashino.info/](https://kashino.info/). It is bilingual (English at `/` and Japanese at `/jp/`) and built with [Astro](https://astro.build/) as a zero-JS static site by default, alongside standalone interactive experiments under `/playground/`.
 
 ## Building and Running
 
-To run this website locally, you will need to have Python and `uv` installed.
+Requires Node.js 22+ and `npm`.
 
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/zendkash/zendkash.github.io.git
-    ```
-2.  **Navigate to the project directory:**
-    ```bash
-    cd zendkash.github.io
-    ```
-3.  **Create a virtual environment:**
-    ```bash
-    uv venv
-    ```
-4.  **Install the dependencies:**
-    ```bash
-    uv pip install -r requirements.txt
-    ```
-5.  **Start the Pelican development server:**
-    ```bash
-    uv run pelican -r -l
-    ```
+```bash
+npm install
+npm run dev      # Local dev server (http://localhost:4321)
+npm run check    # TypeScript / Astro check
+npm run build    # Static build into dist/
+npm run preview  # Preview the built dist/ site
+```
 
-The website will be available at `http://localhost:8000`.
+## Architecture & Conventions
 
-## Development Conventions
-
-*   **Content:** Content is written in Markdown and is located in the `content/` directory. Each page has metadata at the top of the file, such as the title, language, and menu order.
-*   **Theme:** The theme is located in the `theme/` directory and uses Jinja2 templates. The main template is `base.html`, and the page templates are `page.html` and `index.html`.
-*   **Styling:** The website uses the Poole and Hyde CSS frameworks, with custom styles in `self.css`.
-*   **Deployment:** Deployment is handled automatically by a GitHub Action. When changes are pushed to the `main` branch, the action will build the site and deploy it to the `gh-pages` branch.
-*   **Bilingual Support:** The website is bilingual (English and Japanese). The `pelican-i18n-subsites` plugin is used to manage the two language versions. The Japanese content is located in the `content/pages/jp/` directory.
+* **Structured Data (`src/data/`):** Typed YAML collections validated via Zod in `src/content.config.ts`:
+  * `publications.yaml` — local publication records (seeded once from Zotero; no runtime external API).
+  * `experience.yaml` — work experience with `en` and `jp` fields side-by-side.
+  * `education.yaml` — degrees, courses, and awards with `en` and `jp` fields side-by-side.
+  * `playground.yaml` — metadata for experiments listed on `/playground/`.
+* **Build-Time JSON Endpoints (`src/pages/data/`):** Generates `/data/publications.json` and `/data/cv.json` from the YAML collections at build time so `/playground/` apps stay automatically in sync with the static site.
+* **Long-Form Prose (`src/content/pages/`):** Co-located bilingual Markdown files (`<slug>/en.md` and `<slug>/jp.md`) rendered by `src/components/MarkdownPage.astro`.
+* **i18n (`src/i18n.ts`):** Uses Astro's built-in i18n routing (`en` default unprefixed, `jp` under `/jp/` with `<html lang="ja">`). Navigation order and UI labels live in `src/i18n.ts`.
+* **Styling (`src/styles/`):** Poole + Hyde base styles with custom semantic overrides and CSS variables in `self.css`.
+* **Playground (`public/playground/` and `src/pages/playground/`):** English-only interactive experiments (e.g., `/playground/boids/`), linked from `/other/` and `/jp/other/`.
+* **Static Assets (`public/`):** `CNAME`, `favicon.ico`, active images in `public/images/`, and standalone apps in `public/playground/`.
+* **Deployment:** `.github/workflows/deploy.yml` runs `npm ci` and `npm run build` on pushes to `master` and deploys `dist/` to GitHub Pages using `actions/deploy-pages@v4`.

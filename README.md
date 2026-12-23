@@ -4,47 +4,33 @@ This repository contains the source code for Zendai Kashino's personal academic 
 
 ## About
 
-This website serves as a portfolio for Zendai Kashino, an AI/ML Engineer. It includes information about his professional experience, education, publications, and other projects. The site is bilingual, with content available in both English and Japanese.
+This website serves as a portfolio for Zendai Kashino, an AI/ML Engineer. It includes information about his professional experience, education, publications, and other projects. The site is bilingual, with content available in both English (`/`) and Japanese (`/jp/`).
 
-The website is built with [Pelican](https://getpelican.com/) and uses a custom theme.
+The website is built with [Astro](https://astro.build/) and outputs static HTML/CSS by default, with standalone interactive experiments under `/playground/`.
 
-## Content
+## Content & Data
 
-The website includes the following sections:
-
-- **Home**: An overview of Zendai Kashino's background and research interests.
-- **Experience**: A summary of his professional experience.
-- **Education**: Details about his academic background.
-- **Publications**: A list of his published research.
-- **Other**: Information about other projects and interests.
-- **Contact**: How to get in touch.
+- **Structured data (`src/data/`)**: YAML files validated by Zod in `src/content.config.ts` (`publications.yaml`, `experience.yaml`, `education.yaml`, `playground.yaml`). These power both the static pages and build-time JSON endpoints (`/data/publications.json`, `/data/cv.json`).
+- **Long-form pages (`src/content/pages/`)**: Co-located bilingual Markdown (`home`, `autonomous-wisar`, `other`, `contact`).
+- **Playground (`src/pages/playground/` & `public/playground/`)**: Experimental interactive web apps (currently `/playground/boids/`).
 
 ## Development
 
-To run this website locally, you will need to have Python and `uv` installed.
+Requires Node.js 22+ and `npm`.
 
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/zendkash/zendkash.github.io.git
-    ```
-2.  Navigate to the project directory:
-    ```bash
-    cd zendkash.github.io
-    ```
-3.  Start the Pelican development server:
-    ```bash
-    uv run pelican -r -l
-    ```
-
-The website will be available at `http://localhost:8000`.
+```bash
+git clone https://github.com/zendkash/zendkash.github.io.git
+cd zendkash.github.io
+npm install
+npm run dev      # Start local dev server
+npm run check    # Run Astro / TypeScript checks
+npm run build    # Build static site into dist/
+npm run preview  # Preview dist/ locally
+```
 
 ## Deployment
 
-Deployment is handled automatically by a GitHub Action. When changes are pushed to the `main` branch, the action will build the site and deploy it to the `gh-pages` branch.
-
-## Experimental Apps
-
-This repository contains a directory called `experimental-apps` for hosting experimental web applications. These are located in the `theme/static` directory and are copied to the output directory during the build process.
+Deployment is handled automatically by GitHub Actions (`.github/workflows/deploy.yml`). When changes are pushed to the `master` branch, the workflow builds the site with Astro and deploys `dist/` to GitHub Pages via `actions/deploy-pages@v4`.
 
 ## License
 

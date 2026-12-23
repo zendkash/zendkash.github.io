@@ -1,0 +1,82 @@
+---
+import { getEntry } from 'astro:content';
+import { type Locale, UI_LABELS, localizePath } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const entry = await getEntry('education', 'main');
+if (!entry) {
+  throw new Error('Missing education/main entry in src/data/education.yaml');
+}
+const { degrees, awards } = entry.data;
+---
+
+<h1>{UI_LABELS.educationTitle[locale]}</h1>
+
+{
+  degrees.map((deg) => (
+    <article class="cv-entry">
+      <div class="cv-header">
+        <span class="cv-org">{deg.institution[locale]}</span>
+        <span class="cv-location">{deg.location[locale]}</span>
+      </div>
+      <div class="cv-role-row">
+        <span class="cv-role">{deg.degree[locale]}</span>
+        <span class="cv-period">{deg.period[locale]}</span>
+      </div>
+
+      {deg.associatedProject && (
+        <p class="edu-meta">
+          <a href={localizePath(deg.associatedProject, locale)}>
+            {UI_LABELS.associatedProject[locale]}
+          </a>
+        </p>
+      )}
+
+      {(deg.courses?.length || deg.courseGroups?.length) && (
+        <div class="edu-courses">
+          <details>
+            <summary>
+              <strong>{UI_LABELS.associatedCourses[locale]}</strong>
+            </summary>
+            {deg.courses && (
+              <ul>
+                {deg.courses.map((course) => (
+                  <li>{course}</li>
+                ))}
+              </ul>
+            )}
+            {deg.courseGroups &&
+              deg.courseGroups.map((group) => (
+                <details>
+                  <summary>{group.category}</summary>
+                  <ul>
+                    {group.courses.map((course) => (
+                      <li>{course}</li>
+                    ))}
+                  </ul>
+                </details>
+              ))}
+          </details>
+        </div>
+      )}
+    </article>
+  ))
+}
+
+<h3>{UI_LABELS.awards[locale]}</h3>
+<dl class="awards-list">
+  {
+    awards.map((award) => (
+      <>
+        <dt>
+          {award.title} ({award.period})
+        </dt>
+        <dd>{award.description[locale]}</dd>
+      </>
+    ))
+  }
+</dl>

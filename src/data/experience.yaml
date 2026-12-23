@@ -1,0 +1,149 @@
+- id: ghelia
+  organization:
+    en: "GHELIA INC."
+    jp: "ギリア株式会社"
+  location:
+    en: "Taito, Tokyo, Japan"
+    jp: "台東区東京都日本"
+  roles:
+    - title:
+        en: "AI/ML Engineer"
+        jp: "人工知能・機械学習エンジニア"
+      period:
+        en: "2022-present"
+        jp: "2022年-現在"
+  description:
+    en: "Artificial intelligence and machine learning related work."
+    jp: "人工知能・機械学習に関する業務。"
+
+- id: utokyo-rcast
+  organization:
+    en: "RCAST, University of Tokyo"
+    jp: "東京大学先端科学技術研究センター"
+  location:
+    en: "Meguro, Tokyo, Japan"
+    jp: "目黒区東京都日本"
+  roles:
+    - title:
+        en: "Assistant Professor"
+        jp: "助教"
+      period:
+        en: "2021-2022"
+        jp: "2021年–2022年"
+    - title:
+        en: "Project Assistant Professor"
+        jp: "特任助教"
+      period:
+        en: "2020-2021"
+        jp: "2020年–2021年"
+  description:
+    en: "Supervised research projects through to publication across a wide variety of topics relating to human augmentation such as haptics, telepresence, human sensing, augmented reality, robotic augmentation, vocal transformation, and human-machine interaction (see [Publications](/publications/) for details). Supervised students to the completion of their thesis. Conducted public relations duties such as conference and meeting presentations, lab tours, and open houses. Participated in conference organization and operation. Managed lab operations and funding from both corporate and government sources. The latter includes major funding programs such as ERATO, CREST, and Grant-in-Aid for Scientific Research on Innovative Areas."
+    jp: "東京大学先端科学技術研究センター身体情報学研究室にて助教として努めた。職務内容は技術的な内容と管理職としての職務に分かれる。技術的には身体情報学に関する研究開発を行った。具体的には触覚、テレプレゼンス、人センシング、拡張現実、人間拡張ロボット、音声変換、ヒューマンマシンインタラクションを含む人間拡張に関する内容を広く研究した。研究の過程で理論やアルゴリズムの構築を行い、C、C#、Pythonなどを用いたソフトウェアによるシステム実装を行い、人を対象とした実験の設計と実行を行った。詳細は[業績](/jp/publications/)を参照。管理職としては研究室の運営、研究員及び学生の研究マネジメントと指導を行った。具体的にはERATO、CREST、新学術領域研究などを含むプロジェクトの運営・予算執行管理、プロジェクトの戦略を立てる議論、学生を含む所属研究員の研究の方針・内容・手法・発表などについて評価・助言、人事、研究室運営に関する事務を行った。"
+
+- id: utoronto-ra
+  organization:
+    en: "University of Toronto"
+    jp: "トロント大学"
+  location:
+    en: "Toronto, ON, Canada"
+    jp: "トロント市オンタリオ州カナダ"
+  roles:
+    - title:
+        en: "Research Assistant"
+        jp: "リサーチアシスタント"
+      period:
+        en: "2015–2020"
+        jp: "2015年–2020年"
+  description:
+    en: "Developed [multi-agent formation, route, and path planning algorithms](/autonomous-wisar/). Evaluated algorithms by developing and running discrete-time simulations as well as conducting hardware experiments. Co-designed and validated the millirobot used in several hardware experiments. Co-designed several swarm algorithms for this robot. Supervised seven graduate and undergraduate students addressing related sub-problems and served as head teaching assistant for an undergraduate course."
+    jp: "マルチエージェントフォーメーション、経路、軌道計画アルゴリズムの開発。離散時間シミュレーションの開発・実行とハードウェア実験によるアルゴリズムの評価。ハードウェア実験に使用されたミリロボットを共同設計と検証。前述のロボットを利用した群アルゴリズムの共同設計。関連する課題に取り組む7名の大学院生と学部生を指導。"
+
+- id: utoronto-ta
+  organization:
+    en: "University of Toronto"
+    jp: "トロント大学"
+  location:
+    en: "Toronto, ON, Canada"
+    jp: "トロント市オンタリオ州カナダ"
+  roles:
+    - title:
+        en: "Graduate Teaching Assistant - MIE 231"
+        jp: "ティーチングアシスタント–MIE 231"
+      period:
+        en: "2015–2020"
+        jp: "2015年–2020年"
+  description:
+    en: "Marking, invigilation, tutorial, and lab teaching assistant for Probability and Statistics for Engineers. Managed the teaching assistant team as the Head Teaching Assistant."
+    jp: "講義MIE231「技術者のための確率および統計学」で採点、試験監督および座学と実技の指導。その他、ヘッドティーチングアシスタントとしてティーチングアシスタントチームの管理。"
+
+- id: bevo-farms
+  organization:
+    en: "Bevo Farms"
+    jp: "Bevo Farms"
+  location:
+    en: "Milner, BC, Canada"
+    jp: "ミルナー市ブリティッシュコロンビア州カナダ"
+  roles:
+    - title:
+        en: "Capstone project student"
+        jp: "学部生プロジェクト"
+      period:
+        en: "September 2014–January 2015"
+        jp: "2014年9月–2015年1月"
+  description:
+    en: "The design and implementation of a large scale robotic work platform for reducing strain on workers in a hydroponic seedling farm. Developed initial prototype of the [Bevo Farms Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation). Specifically focused on devloping the autonomous control system and electronics for sensing and mobility."
+    jp: "水耕苗農場における労働者の負担を軽減するための大規模ロボット作業プラットフォームの設計と実装。現在Bevo Farms社で運用されている[Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation)のプロトタイプの開発。特に制御、電子システムの開発に従事。"
+
+- id: nz-technologies
+  organization:
+    en: "NZ Technologies"
+    jp: "NZ Technologies"
+  location:
+    en: "Vancouver, BC, Canada"
+    jp: "バンクーバー市ブリティッシュコロンビア州カナダ"
+  roles:
+    - title:
+        en: "Embedded Systems Research Engineer"
+        jp: "組込みシステム研究エンジニア"
+      period:
+        en: "May 2014–September 2014"
+        jp: "2014年5月–2014年9月"
+  description:
+    en: "Developed real time machine vision applications for use on mobile and embedded applications. Designed and constructed experimental prototypes and proof of concept devices for new device ideas. Devices included embedded sensor devices employing machine vision and wireless networking."
+    jp: "モバイルおよび組込システムで使用するためのリアルタイムマシンビジョンプログラムの開発。概念実証のために新装置のプロトタイプの設計と実施。装置は、マシンビジョンおよび無線ネットワーキングを使用する組込型センサー装置。"
+
+- id: azbil
+  organization:
+    en: "Azbil Corporation"
+    jp: "アズビル株式会社"
+  location:
+    en: "Fujisawa, Kanagawa, Japan"
+    jp: "藤沢市神奈川県日本"
+  roles:
+    - title:
+        en: "Intern"
+        jp: "インターン"
+      period:
+        en: "June 2013–December 2013"
+        jp: "2013年6月–2013年12月"
+  description:
+    en: "Worked in the Actuating Technologies Group of the Core Technologies Department to apply the HALCON machine vision software package for image processing of a visually cluttered environment. Evaluated and improved the operation of a mechanism for linear actuation. Assisted in the design of the control circuitry and experimental setup for the mechanism."
+    jp: "基幹技術開発部でHALCONマシンビジョンソフトを使った雑然とした環境での画像処理。線形アクチュエータ動作の評価および制御回路と実験装置の設計。"
+
+- id: ubc-outreach
+  organization:
+    en: "UBC Physics and Astronomy Outreach"
+    jp: "ブリティッシュコロンビア大学 物理・天文学部アウトリーチ"
+  location:
+    en: "Vancouver, BC, Canada"
+    jp: "バンクーバー市ブリティッシュコロンビア州カナダ"
+  roles:
+    - title:
+        en: "Outreach assistant"
+        jp: "アウトリーチアシスタント"
+      period:
+        en: "January 2012–April 2012"
+        jp: "2012年1月–2012年4月"
+  description:
+    en: "Created and managed the registrations for a nationally written exam for students up to Grade 10. Assisted in organizing events and competitions for encouraging the public to take interest in the sciences. Researched and wrote articles for publication on a web platform."
+    jp: "全国の中学３年生未満の学生が参加できる試験を作成。試験の登録を管理。一般の人々に科学に関心を持ってもらうためのイベントや競技会の開催を支援。ネットで公開するための教育記事を作成。"
