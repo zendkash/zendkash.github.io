@@ -2,7 +2,8 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
-const experiments = await getCollection('playground');
+const experiments = (await getCollection('playground'))
+  .sort((a, b) => a.data.order - b.data.order);
 ---
 
 <BaseLayout title="Playground" locale="en">

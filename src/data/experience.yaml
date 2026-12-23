@@ -1,4 +1,5 @@
 - id: ghelia
+  order: 1
   organization:
     en: "GHELIA INC."
     jp: "ギリア株式会社"
@@ -17,6 +18,7 @@
     jp: "人工知能・機械学習に関する業務。"
 
 - id: utokyo-rcast
+  order: 2
   organization:
     en: "RCAST, University of Tokyo"
     jp: "東京大学先端科学技術研究センター"
@@ -41,6 +43,7 @@
     jp: "東京大学先端科学技術研究センター身体情報学研究室にて助教として努めた。職務内容は技術的な内容と管理職としての職務に分かれる。技術的には身体情報学に関する研究開発を行った。具体的には触覚、テレプレゼンス、人センシング、拡張現実、人間拡張ロボット、音声変換、ヒューマンマシンインタラクションを含む人間拡張に関する内容を広く研究した。研究の過程で理論やアルゴリズムの構築を行い、C、C#、Pythonなどを用いたソフトウェアによるシステム実装を行い、人を対象とした実験の設計と実行を行った。詳細は[業績](/jp/publications/)を参照。管理職としては研究室の運営、研究員及び学生の研究マネジメントと指導を行った。具体的にはERATO、CREST、新学術領域研究などを含むプロジェクトの運営・予算執行管理、プロジェクトの戦略を立てる議論、学生を含む所属研究員の研究の方針・内容・手法・発表などについて評価・助言、人事、研究室運営に関する事務を行った。"
 
 - id: utoronto-ra
+  order: 3
   organization:
     en: "University of Toronto"
     jp: "トロント大学"
@@ -59,6 +62,7 @@
     jp: "マルチエージェントフォーメーション、経路、軌道計画アルゴリズムの開発。離散時間シミュレーションの開発・実行とハードウェア実験によるアルゴリズムの評価。ハードウェア実験に使用されたミリロボットを共同設計と検証。前述のロボットを利用した群アルゴリズムの共同設計。関連する課題に取り組む7名の大学院生と学部生を指導。"
 
 - id: utoronto-ta
+  order: 4
   organization:
     en: "University of Toronto"
     jp: "トロント大学"
@@ -77,6 +81,7 @@
     jp: "講義MIE231「技術者のための確率および統計学」で採点、試験監督および座学と実技の指導。その他、ヘッドティーチングアシスタントとしてティーチングアシスタントチームの管理。"
 
 - id: bevo-farms
+  order: 5
   organization:
     en: "Bevo Farms"
     jp: "Bevo Farms"
@@ -95,6 +100,7 @@
     jp: "水耕苗農場における労働者の負担を軽減するための大規模ロボット作業プラットフォームの設計と実装。現在Bevo Farms社で運用されている[Mothership](https://www.bevofarms.com/about-bevo-farms/greenhouse-innovation)のプロトタイプの開発。特に制御、電子システムの開発に従事。"
 
 - id: nz-technologies
+  order: 6
   organization:
     en: "NZ Technologies"
     jp: "NZ Technologies"
@@ -113,6 +119,7 @@
     jp: "モバイルおよび組込システムで使用するためのリアルタイムマシンビジョンプログラムの開発。概念実証のために新装置のプロトタイプの設計と実施。装置は、マシンビジョンおよび無線ネットワーキングを使用する組込型センサー装置。"
 
 - id: azbil
+  order: 7
   organization:
     en: "Azbil Corporation"
     jp: "アズビル株式会社"
@@ -131,6 +138,7 @@
     jp: "基幹技術開発部でHALCONマシンビジョンソフトを使った雑然とした環境での画像処理。線形アクチュエータ動作の評価および制御回路と実験装置の設計。"
 
 - id: ubc-outreach
+  order: 8
   organization:
     en: "UBC Physics and Astronomy Outreach"
     jp: "ブリティッシュコロンビア大学 物理・天文学部アウトリーチ"
