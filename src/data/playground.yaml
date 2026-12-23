@@ -1,0 +1,9 @@
+- id: boids
+  title: "Boids Simulation"
+  href: "/playground/boids/"
+  description: "Flocking simulation built with HTML5 Canvas and vanilla JavaScript."
+  status: live
+  tags:
+    - simulation
+    - canvas
+    - swarm

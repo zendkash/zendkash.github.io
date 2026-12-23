@@ -1,0 +1,88 @@
+---
+import { getCollection } from 'astro:content';
+import { type Locale, UI_LABELS } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const allPubs = await getCollection('publications');
+
+const typeOrder = [
+  'journal',
+  'conference',
+  'thesis',
+  'workshop',
+  'book',
+  'preprint',
+  'other',
+] as const;
+
+const sorted = [...allPubs].sort((a, b) => {
+  if (b.data.year !== a.data.year) return b.data.year - a.data.year;
+  if ((b.data.month ?? 0) !== (a.data.month ?? 0)) {
+    return (b.data.month ?? 0) - (a.data.month ?? 0);
+  }
+  return a.data.title.localeCompare(b.data.title);
+});
+
+const groups = typeOrder
+  .map((type) => ({
+    type,
+    label: UI_LABELS.publicationTypes[type][locale],
+    items: sorted.filter((entry) => entry.data.type === type),
+  }))
+  .filter((g) => g.items.length > 0);
+---
+
+<h1>{UI_LABELS.publicationsTitle[locale]}</h1>
+
+{
+  groups.map((group) => (
+    <section class="pub-group">
+      <h2 class="pub-group-heading">{group.label}</h2>
+      <ul class="pub-list">
+        {group.items.map(({ data }) => {
+          const doiUrl = data.doi ? `https://doi.org/${data.doi}` : undefined;
+          const primaryLink = doiUrl ?? data.url;
+          const metaParts = [
+            data.venue,
+            data.volume
+              ? data.issue
+                ? `vol. ${data.volume}, no. ${data.issue}`
+                : `vol. ${data.volume}`
+              : undefined,
+            data.pages ? `pp. ${data.pages}` : undefined,
+            data.dateLabel ?? String(data.year),
+          ].filter(Boolean);
+          return (
+            <li class="pub-item" id={data.id}>
+              <div class="pub-title">
+                {primaryLink ? (
+                  <a href={primaryLink}>{data.title}</a>
+                ) : (
+                  data.title
+                )}
+              </div>
+              {data.authors.length > 0 && (
+                <div class="pub-authors">{data.authors.join(', ')}</div>
+              )}
+              {metaParts.length > 0 && (
+                <div class="pub-venue">{metaParts.join(', ')}</div>
+              )}
+              {(doiUrl || data.url || data.pdf || data.code) && (
+                <div class="pub-links">
+                  {doiUrl && <a href={doiUrl}>DOI</a>}
+                  {data.url && data.url !== doiUrl && <a href={data.url}>Link</a>}
+                  {data.pdf && <a href={data.pdf}>PDF</a>}
+                  {data.code && <a href={data.code}>Code</a>}
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  ))
+}

@@ -1,0 +1,156 @@
+- id: main
+  degrees:
+    - id: utoronto-phd
+      institution:
+        en: "University of Toronto"
+        jp: "トロント大学"
+      location:
+        en: "Toronto, ON, Canada"
+        jp: "トロント市 オンタリオ州 カナダ"
+      degree:
+        en: "Ph.D. in Mechanical and Industrial Engineering"
+        jp: "機械・生産管理工学 博士後期課程 修了"
+      period:
+        en: "2015-2020"
+        jp: "2015年-2020年"
+      associatedProject: "autonomous-wisar"
+      courses:
+        - "CSC2515H - Introduction to Machine Learning"
+        - "MIE1070H - Intelligent Robots for Society"
+        - "APS1005H - Operations Research for Engineering Management"
+        - "MIE1718H - Computer Integrated Manufacturing"
+        - "MIE1621H - Non-Linear Optimization"
+        - "MIE1613H - Stochastic Simulation"
+
+    - id: ubc-basc
+      institution:
+        en: "University of British Columbia"
+        jp: "ブリティッシュコロンビア大学"
+      location:
+        en: "Vancouver, BC, Canada"
+        jp: "バンクーバー市 ブリティッシュコロンビア州 カナダ"
+      degree:
+        en: "B.A.Sc. in Engineering Physics, Minor in Honours Math"
+        jp: "工学部物理工学科（副専攻 数学）"
+      period:
+        en: "2010-2015"
+        jp: "2010年-2015年"
+      courseGroups:
+        - category: "Mathematics"
+          courses:
+            - "MATH 405 - Numerical Methods for Differential Equations"
+            - "MATH 401 - Green's Functions and Variational Methods"
+            - "MATH 400 - Applied Partial Differential Equations"
+            - "MATH 345 - Applied Nonlinear Dynamics and Chaos"
+            - "MATH 340 - Introduction to Linear Programming"
+            - "MATH 320 - Real Variables I"
+            - "MATH 318 - Probability with Physical Applications"
+            - "MATH 307 - Applied Linear Algebra"
+            - "MATH 305 - Applied Complex Analysis"
+            - "MATH 301 - Applied Analysis"
+            - "MATH 257 - Partial Differential Equations"
+            - "MATH 255 - Ordinary Differential Equations"
+            - "MATH 221 - Matrix Algebra"
+            - "MATH 217 - Multivariable and Vector Calculus"
+            - "MATH 101 - Integral Calculus with Applications to Physical Sciences and Engineering"
+            - "MATH 100 - Differential Calculus with Applications to Physical Sciences and Engineering"
+        - category: "Physics"
+          courses:
+            - "PHYS 408 - Optics"
+            - "PHYS 403 - Statistical Mechanics"
+            - "PHYS 401 - Electromagnetic Theory"
+            - "PHYS 350 - Applications of Classical Mechanics"
+            - "PHYS 304 - Introduction to Quantum Mechanics"
+            - "PHYS 301 - Electricity and Magnetism"
+            - "PHYS 250 - Introduction to Modern Physics"
+            - "PHYS 170 - Mechanics I"
+            - "PHYS 153 - Elements of Physics"
+        - category: "Computer Science"
+          courses:
+            - "CPSC 420 - Advanced Algorithms Design and Analysis"
+            - "CPSC 322 - Introduction to Artificial Intelligence"
+            - "CPSC 260 - Object-Oriented Programming"
+        - category: "Electrical Engineering"
+          courses:
+            - "EECE 490E - Topics in Signals & Communications"
+            - "EECE 450 - Economic Analysis of Engineering Projects"
+            - "EECE 376 - Electronics and Electromechanics"
+            - "EECE 360 - Systems and Control"
+            - "EECE 356 - Electronic Circuits II"
+            - "EECE 355 - Digital Systems and Microcomputers"
+            - "EECE 353 - Digital Systems Design"
+            - "EECE 320 - Discrete Structures & Algorithms"
+            - "EECE 284 - Electronics Laboratory"
+            - "EECE 253 - Electric Circuits II"
+            - "EECE 251 - Electric Circuits I"
+        - category: "Engineering Physics"
+          courses:
+            - "ENPH 479 - Engineering Physics Project III"
+            - "ENPH 459 - Engineering Physics Project II"
+            - "ENPH 352 - Laboratory Techniques in Physics"
+            - "ENPH 270 - Mechanics II"
+            - "ENPH 259 - Experimental Techniques"
+            - "ENPH 257 - Heat and Thermodynamics"
+            - "ENPH 253 - Introduction to Instrument Design"
+        - category: "Mechanical Engineering"
+          courses:
+            - "MECH 280 - Introduction to Fluid Mechanics"
+            - "MECH 260 - Introduction to Mechanics of Materials"
+        - category: "Applied Science"
+          courses:
+            - "APSC 450 - Professional Engineering Practice"
+            - "APSC 410 - Co-operative Work Placement"
+            - "APSC 310 - Co-operative Work Placement"
+            - "APSC 279 - Engineering Materials Laboratory"
+            - "APSC 278 - Engineering Materials"
+            - "APSC 210 - Co-operative Work Placement"
+            - "APSC 203 - Technical Communication Engineering Physics II"
+            - "APSC 202 - Technical Communication Engineering Physics I"
+            - "APSC 160 - Introduction To Computation In Engineering Design"
+            - "APSC 150 - Engineering Case Studies"
+            - "APSC 122 - Introduction to Engineering"
+            - "APSC 110 - Co-operative Work Placement"
+
+  awards:
+    - id: ogs
+      title: "Ontario Graduate Scholarship"
+      period: "2016-2019"
+      description:
+        en: "Merit based scholarship encouraging excellence in graduate studies."
+        jp: "学術的功績をもとに授与される。"
+    - id: mie-travel-2017
+      title: "MIE Graduate Student Travel Grant"
+      period: "2017"
+      description:
+        en: "Departmental travel grant."
+        jp: "国際学会に参加する際に学部より授与される。"
+    - id: ras-iros-2017
+      title: "RAS IROS 2017 Travel Grant"
+      period: "2017"
+      description:
+        en: "IEEE RAS sponsored travel grant."
+        jp: "IROS2017に参加する際にIEEE/RASにより授与される。"
+    - id: sgs-2017
+      title: "SGS Conference Grant"
+      period: "2017"
+      description:
+        en: "Travel grant sponsored by the University of Toronto School of Graduate Studies"
+        jp: "国際学会に参加する際にトロント大学大学院により授与される。"
+    - id: roy-nodwell-2015
+      title: "Roy Nodwell Memorial Prize"
+      period: "2015"
+      description:
+        en: "Senior undergraduate project prize award."
+        jp: "学部生最終プロジェクトに授与される。"
+    - id: trek-2012
+      title: "Trek Excellence Scholarship"
+      period: "2012"
+      description:
+        en: "Offered to the top 5% of domestic students at UBC Vancouver."
+        jp: "UBCバンクーバーで国内学生のトップ５％に授与される。"
+    - id: deans-honour-list
+      title: "Dean’s Honour List"
+      period: "2010–2015"
+      description:
+        en: "Awarded for academic excellence in undergraduate studies."
+        jp: "学部課程での学術的優秀さに対して授与される。"

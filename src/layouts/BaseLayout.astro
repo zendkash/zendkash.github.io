@@ -1,0 +1,86 @@
+---
+import '../styles/poole.css';
+import '../styles/hyde.css';
+import '../styles/syntax.css';
+import '../styles/self.css';
+import {
+  type Locale,
+  htmlLang,
+  SITE_META,
+  NAV_ITEMS,
+  localizePath,
+  alternateLocalePath,
+} from '../i18n';
+
+interface Props {
+  title?: string;
+  locale: Locale;
+  activeSlug?: string;
+}
+
+const { title, locale, activeSlug } = Astro.props;
+const siteTitle = SITE_META.title[locale];
+const pageTitle = title && title !== siteTitle ? `${title} | ${siteTitle}` : siteTitle;
+const homeHref = localizePath('index', locale);
+const otherLocale: Locale = locale === 'en' ? 'jp' : 'en';
+const switchHref = alternateLocalePath(Astro.url.pathname, otherLocale);
+const currentYear = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang={htmlLang(locale)}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>{pageTitle}</title>
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <div class="container sidebar-sticky">
+        <div class="sidebar-about">
+          <img
+            class="sidebar-avatar"
+            src="/images/IMG_20190101_150621.jpg"
+            alt={siteTitle}
+          />
+          <h1>
+            <a href={homeHref}>{siteTitle}</a>
+          </h1>
+          <p class="lead">{SITE_META.description[locale]}</p>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Primary">
+          {
+            NAV_ITEMS.map((item) => {
+              const href = localizePath(item.slug, locale);
+              const isActive = activeSlug === item.slug;
+              return (
+                <a
+                  class:list={['sidebar-nav-item', { active: isActive }]}
+                  href={href}
+                  aria-current={isActive ? 'page' : undefined}
+                >
+                  {item.label[locale]}
+                </a>
+              );
+            })
+          }
+        </nav>
+
+        <div class="language-switcher">
+          <a href={switchHref}>{SITE_META.langChange[otherLocale]}</a>
+        </div>
+
+        <p class="sidebar-copy">&copy; {currentYear}. All rights reserved.</p>
+      </div>
+    </aside>
+
+    <main class="content container">
+      <div class="page">
+        <slot />
+      </div>
+    </main>
+  </body>
+</html>

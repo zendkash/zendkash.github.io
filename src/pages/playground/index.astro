@@ -1,0 +1,31 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const experiments = await getCollection('playground');
+---
+
+<BaseLayout title="Playground" locale="en">
+  <h1>Playground</h1>
+  <p>A collection of experimental web applications and interactive prototypes.</p>
+
+  <div class="playground-list">
+    {
+      experiments.map(({ data }) => (
+        <article class="playground-card">
+          <h2>
+            <a href={data.href}>{data.title}</a>
+          </h2>
+          <p>{data.description}</p>
+          {data.tags.length > 0 && (
+            <div class="playground-tags">
+              {data.tags.map((tag) => (
+                <span class="playground-tag">{tag}</span>
+              ))}
+            </div>
+          )}
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import { type Locale, UI_LABELS, parseInlineLinks } from '../i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const entries = await getCollection('experience');
+---
+
+<h1>{UI_LABELS.experienceTitle[locale]}</h1>
+
+{
+  entries.map(({ data }) => {
+    const descParts = parseInlineLinks(data.description[locale]);
+    return (
+      <article class="cv-entry">
+        <div class="cv-header">
+          <span class="cv-org">{data.organization[locale]}</span>
+          <span class="cv-location">{data.location[locale]}</span>
+        </div>
+        {data.roles.map((role) => (
+          <div class="cv-role-row">
+            <span class="cv-role">{role.title[locale]}</span>
+            <span class="cv-period">{role.period[locale]}</span>
+          </div>
+        ))}
+        <p class="cv-description">
+          {descParts.map((part) =>
+            part.href ? <a href={part.href}>{part.text}</a> : part.text,
+          )}
+        </p>
+      </article>
+    );
+  })
+}
