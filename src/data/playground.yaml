@@ -1,4 +1,5 @@
 - id: boids
+  order: 1
   title: "Boids Simulation"
   href: "/playground/boids/"
   description: "Flocking simulation built with HTML5 Canvas and vanilla JavaScript."

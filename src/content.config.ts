@@ -1,5 +1,6 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
 import { file, glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const bilingualText = z.object({
   en: z.string(),
@@ -50,6 +51,7 @@ const experience = defineCollection({
   loader: file('src/data/experience.yaml'),
   schema: z.object({
     id: z.string(),
+    order: z.number().int(),
     organization: bilingualText,
     location: bilingualText,
     roles: z.array(
@@ -100,6 +102,7 @@ const playground = defineCollection({
   loader: file('src/data/playground.yaml'),
   schema: z.object({
     id: z.string(),
+    order: z.number().int(),
     title: z.string(),
     href: z.string(),
     description: z.string(),

@@ -9,9 +9,13 @@ export const GET: APIRoute = async () => {
   ]);
 
   const payload = {
-    experience: experienceEntries.map((entry) => entry.data),
+    experience: experienceEntries
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((entry) => entry.data),
     education: educationEntry?.data ?? { degrees: [], awards: [] },
-    playground: playgroundEntries.map((entry) => entry.data),
+    playground: playgroundEntries
+      .sort((a, b) => a.data.order - b.data.order)
+      .map((entry) => entry.data),
   };
 
   return new Response(JSON.stringify(payload, null, 2), {

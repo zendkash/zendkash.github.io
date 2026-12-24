@@ -7,7 +7,8 @@ interface Props {
 }
 
 const { locale } = Astro.props;
-const entries = await getCollection('experience');
+const entries = (await getCollection('experience'))
+  .sort((a, b) => a.data.order - b.data.order);
 ---
 
 <h1>{UI_LABELS.experienceTitle[locale]}</h1>
